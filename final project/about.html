@@ -1,6 +1,82 @@
 <head>
-    <link rel="stylesheet" type="text/css" href="../mystyle.css">
+    <html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="../CSS files/mystyle_bootstrap1.css">
 </head>
 <body>
-    <a href="mainpage.html">Home</a>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">RM</a>
+     <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="mainpage.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="cv.html">CV</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="projects.html">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a> 
+      </ul>
+  </div>
+</nav>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<section>
+<!-- Use container-fluid for full width, and pt-0 / mt-0 to keep it flush with the top -->
+<div class="container-fluid pt-0 mt-0">
+  <!-- g-0 removes the default horizontal gutter/padding on the left edge -->
+  <div class="row g-0">
+    
+    <!-- Left Column: Adjust col-md-6 to control how wide the carousel is -->
+    <div class="col-12 col-md-6">
+      <div id="leftTopCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="../assets/image (1).png" class="d-block w-100" alt="First slide">
+          </div>
+          <div class="carousel-item">
+            <img src="../assets/image (2).png" class="d-block w-100" alt="Second slide">
+          </div>
+          <div class="carousel-item">
+            <img src="../assets/image (4).png" class="d-block w-100" alt="Third slide">
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#leftTopCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#leftTopCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Column: Content next to the carousel -->
+    <div class="col-12 col-md-6 p-4">
+      <h2>About Me</h2>
+      <p>This content sits cleanly to the right of your carousel.</p>
+    </div>
+
+</div>
+
+</div>
+</section>
+<!-- Solid button link -->
+<!-- Outline button link -->
+<a href="contact.html" class="btn btn-outline-secondary">Get in Touch</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+
 </body>
