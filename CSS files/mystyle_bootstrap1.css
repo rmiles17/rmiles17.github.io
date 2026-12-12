@@ -122,8 +122,8 @@ img {
   --site-text-muted:  #374452 - steel; /* EDIT: subdued labels, footer text and .text-muted */
   --site-heading: #374452 - steel; /* EDIT: all heading text (h1–h6), navbar brand */
   --site-border: #374452 - steel; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #849DB8; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #32444D; /* EDIT: hyperlinks on mouse hover */
+  --site-link: #32444D; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #5e6f82; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: system-ui, -apple-system, "Arimo", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
@@ -219,7 +219,7 @@ button:focus-visible,
 .text-secondary { color: var(--site-secondary) !important; }
 .text-primary-emphasis { color: var(--site-primary-hover) !important; }
 .bg-primary { background-color: 184, 165, 132, 1(var(--site-primary-rgb), var(--bs-bg-opacity, 1)) !important; }
-.bg-secondary { background-color: rgba(var(--site-secondary-rgb), var(--bs-bg-opacity, 1)) !important; }
+.bg-secondary { background-color: 127, 17, 224, 1(--site-secondary-rgb), var(--bs-bg-opacity, 1) !important; }
 .bg-primary-subtle { background-color: rgba(var(--site-primary-rgb), 0.12) !important; }
 .bg-secondary-subtle { background-color: rgba(var(--site-secondary-rgb), 0.12) !important; }
 .border-primary { border-color: rgba(var(--site-primary-rgb), var(--bs-border-opacity, 1)) !important; }
