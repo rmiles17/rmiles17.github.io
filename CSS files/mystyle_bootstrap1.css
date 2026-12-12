@@ -23,6 +23,10 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
 margin: 4px; /* Set the desired margin value */
 }
 
+navbar {
+  
+}
+
 .border-primary {
   text-align: center;
 }
@@ -37,6 +41,7 @@ h3 {
 
 h4 {
   text-align: center;
+  color: #7fb3fa;
 }
 
 h5 {
@@ -60,7 +65,7 @@ button {
 }
 
 img {
-  border: 4px solid #374452;
+  border: 4px solid white;
 }
 
 .carousel-img {
@@ -88,7 +93,7 @@ img {
 .bordered-section {
   padding-bottom: 24px;             /* Space between content and the line */
   margin-bottom: 24px;              /* Space between the line and the next section */
-    border: 3px solid #374452; /* width | style | color */
+    border: 3px solid #587cad; /* width | style | color */
   border-radius: 8px;        /* rounds the corners */
   padding: 16px;             /* adds space inside the border */
   overflow: hidden;          /* clips inner images to match rounded corners */
@@ -96,12 +101,12 @@ img {
 
   /* Brand palette */
   --site-primary: #374452; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #636d78; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #white; /* EDIT: pressed/selected primary button colour */
+  --site-primary-hover: #f1f4f8; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #7fb3fa /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 133, 180, 204; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #B8A584; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #757C85; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #374452 - steel; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-hover: #587cad; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #7fb3fa - steel; /* EDIT: pressed/selected secondary buttons */
   --site-secondary-rgb: 204, 172, 133; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
@@ -115,15 +120,15 @@ img {
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #849DB8; /* EDIT: overall page background */
+  --site-body-bg: #223043; /* EDIT: overall page background */
   --site-surface: #white; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #374452; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #182533; /* EDIT: default paragraph/body and table text */
-  --site-text-muted:  #374452 - steel; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #374452 - steel; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #374452 - steel; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #32444D; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #5e6f82; /* EDIT: hyperlinks on mouse hover */
+  --site-surface-muted: #223043; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #f1f4f8; /* EDIT: default paragraph/body and table text */
+  --site-text-muted:  #587cad - steel; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #587cad - steel; /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #223043 - steel; /* EDIT: cards, forms, tables and component borders */
+  --site-link: #7fb3fa; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #f1f4f8; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: system-ui, -apple-system, "Arimo", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
@@ -437,7 +442,7 @@ button:focus-visible,
 .site-radius-lg { border-radius: var(--site-radius-lg); }
 /* Optional footer style: background, muted text and top border. */
 .site-footer {
-  background-color: var(--site-surface-muted);
+  background-color: (--site-surface-muted);
   color: var(--site-text-muted);
   border-top: 1px solid var(--site-border);
 }
