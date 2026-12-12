@@ -17,14 +17,10 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    Brand values live here; each variable explains which site elements it affects.
    RGB channels are comma-separated and must match the corresponding hex colour.
    ======================================================================== */
-:root{
+:root {
 
 .body {
 margin: 4px; /* Set the desired margin value */
-}
-
-navbar {
-  
 }
 
 .border-primary {
@@ -41,7 +37,6 @@ h3 {
 
 h4 {
   text-align: center;
-  color: #7fb3fa;
 }
 
 h5 {
@@ -60,12 +55,16 @@ p {
   text-align: center;
 }
 
-button {
-  align: center;
+.btn {
+  text-align: center;
 }
 
 img {
-  border: 4px solid white;
+  border: 4px solid #587cad;
+}
+
+textarea class {
+  border: 3px solid #587cad;
 }
 
 .carousel-img {
@@ -73,13 +72,6 @@ img {
   width: 100%;
   object-fit: fill;       /* Fills the area without stretching */
   object-position: center; /* Keeps the center of the photo in view */
-}
-
-.card {
-  border: 3px solid #374452; /* width | style | color */
-  border-radius: 8px;        /* rounds the corners */
-  padding: 16px;             /* adds space inside the border */
-  overflow: hidden;          /* clips inner images to match rounded corners */
 }
 
 .form-container {
@@ -100,14 +92,14 @@ img {
 }
 
   /* Brand palette */
-  --site-primary: #374452; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #f1f4f8; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary: #223043; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #587cad; /* EDIT: primary hover colour; hovered buttons and links */
   --site-primary-active: #7fb3fa /* EDIT: pressed/selected primary button colour */
-  --site-primary-rgb: 133, 180, 204; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #B8A584; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-primary-rgb: 34, 48, 67; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
+  --site-secondary: #7fb3fa; /* EDIT: secondary brand colour; secondary buttons and utility classes */
   --site-secondary-hover: #587cad; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #7fb3fa - steel; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 204, 172, 133; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-secondary-active: #white; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 127, 179, 250; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
   --site-success: #198754; /* EDIT: success/confirmation status colour */
@@ -135,11 +127,11 @@ img {
   --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
   --site-base-size: 1.5rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
-  --site-h1-size: clamp(4rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
+  --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
   --site-h2-size: clamp(1.5rem, 3vw, 2.5rem); /* EDIT: H2 heading size, responsive via clamp() */
-  --site-h3-size: clamp(1.17rem, 2.5vw, 2rem); /* EDIT: H3 heading size, responsive via clamp() */
-  --site-h4-size: 1.5rem; /* EDIT: H4 heading size */
-  --site-h5-size: 1.25rem; /* EDIT: H5 heading size */
+  --site-h3-size: clamp(1.3rem, 2.5vw, 2rem); /* EDIT: H3 heading size, responsive via clamp() */
+  --site-h4-size: 1.2rem; /* EDIT: H4 heading size */
+  --site-h5-size: 1.1rem; /* EDIT: H5 heading size */
   --site-h6-size: 1rem; /* EDIT: H6 heading size */
   --site-heading-weight: 700; /* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
 
@@ -338,7 +330,7 @@ button:focus-visible,
 /* ========================================================================
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
    ======================================================================== */
-.navbar { --bs-navbar-brand-color: #757C85 - grey; (--site-heading);}
+.navbar { --bs-navbar-brand-color: var(--site-heading); }
 .navbar-brand { font-weight: 800; }
 /* Light navbar links: normal, hover and active colours from Section A. */
 .navbar-light, .navbar[data-bs-theme="light"] {
