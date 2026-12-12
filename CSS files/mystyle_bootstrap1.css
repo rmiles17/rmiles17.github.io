@@ -27,6 +27,10 @@ margin: 4px; /* Set the desired margin value */
   text-align: center;
 }
 
+h1 {
+  text-align:center;
+}
+
 h2 {
   text-align: center;
 }
