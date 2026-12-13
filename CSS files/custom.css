@@ -1,0 +1,77 @@
+.body {
+  margin: 4px; /* Set the desired margin value */
+}
+
+.border-primary {
+  text-align: center;
+}
+
+text
+    h1 {
+        text-align: center;
+    }
+
+    h2 {
+    text-align: center;
+    }
+
+    h3 {
+    text-align: center;
+    }
+
+    h4 {
+    text-align: center;
+    }
+
+    h5 {
+    text-align: center;
+    }
+
+    h6 {
+    text-align: center;
+    }
+
+    ul {
+    text-align: center;
+    }
+
+    .btn {
+    text-align: center;
+    }
+
+    .bordered-section {
+    border: 3px solid #587cad;
+    }
+
+
+.carousel-img {
+  height: 100%;
+  width: 100%;
+  object-fit: fill;       /* Fills the area without stretching */
+  object-position: center; /* Keeps the center of the photo in view */
+}
+
+.form-container {
+  display: block;
+  flex-direction: column;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Gives the container full screen height */
+}
+
+.bordered-section {
+  padding-bottom: 24px;             /* Space between content and the line */
+  margin-bottom: 24px;              /* Space between the line and the next section */
+  border: 3px solid #587cad;        /* width | style | color */
+  border-radius: 8px;               /* rounds the corners */
+  padding: 16px;                    /* adds space inside the border */
+  overflow: hidden;                 /* clips inner images to match rounded corners */
+}
+
+ .btn {
+  color: #ffffff;
+  background-color: #587cad;
+  border: none;
+   --bs-btn-hover-bg: #80c1ff;
+   --bs-btn-active-bg: #587cad;
+ }
