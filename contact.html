@@ -55,43 +55,78 @@
   </header><br>
 <!--Header Ends-->
 
+
 <main>
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-2">
+  <!-- Main content of the page -->
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-2">
       </div> 
-      <div class="col-8">
-        <u><h1>Contact Me!</h1></u><br>
-          <section class="bordered-section">
-          <h2>If you have any questions or would like to get in touch, I would love to hear from you!</h2>
-          <h3 class="text-secondary">Feel free to fill out the form below and check out my social media.</h3>
-          </section>
-      </div>
-    </div>
+        <div class="col-8">
+          <u><h1>Contact Me!</h1></u><br>
+            <section class="bordered-section">
+            <!-- Small Introduction to Contact Page -->
+            <h2 class="text-secondary">If you have any questions or comments, I would love to hear from you!</h2>
+            <h3 class="text-secondary">Feel free to reach out through my social media or the form below.</h3>
+            </section>
+        </div>
+        <!-- Introduction ends -->
+        <div class="col-2">
+        </div>
+      <div>
+    </div><br>
+
     <div class="row">
-      <div class="col-2">
+      <div class="col-1">  
+        </div>
+        <!-- Contact information section starts -->
+      <div class="col-5 text-wrap">
+        <section class="bordered-section">
+        <h3 class="text-secondary">Contact Info</h3>
+        <!-- Text break added because email is too long and wouldn't stay on the page with smaller screens-->
+        <h4 class="text-break">Email: rowan.e.miles@mail.mcgill.ca</h4>
+        <div class="text-center">
+        <!-- LinkedIn logo image which is clicked through to profile -->
+        <a href="https://www.linkedin.com/in/rowan-miles-a58318208/">
+          <img src="assets/linkedin-recolored.svg" alt="LinkedIn logo in light blue" width="40px" height="40px">
+          </a>
+        <!-- Instagram logo image which is clicked through to profile -->
+          <a href="https://www.instagram.com/rowanpmiles/">
+          <img src="assets/instagram-recolored.svg" alt="Instagram logo in light blue" width="40px" height="40px">
+        </a>
       </div>
-    <div class="col-8">
-      <section class="bordered-section">
-        <form>         
-          <div class="mb-3">  
-            <label for="exampleFormControlInput1" class="form-label text-white">Name:</label>
-            <input type="name" class="form-control bg-white text-primary" id="exampleFormControlTextInput1" placeholder="Name">
-          </div>
-          <div class="mb-3">     
-            <label for="exampleFormControlInput1" class="form-label text-white">Email address:</label>
-            <input type="email" class="form-control bg-white text-primary" id="exampleFormControlInput1" placeholder="name@example.com">
-          </div>
-          <div class="mb-3">
-            <label for="exampleFormControlTextarea1" class="form-label text-white">Message</label>
-            <textarea class="form-control bg-white text-primary" id="exampleFormControlTextarea1" placeholder=". . ."></textarea>
-          </div>
-          <button type="submit" class="btn btn-secondary text-primary">Submit</button><!--Distinct from other buttons-->
-        </form>
       </section>
     </div>
+
+    <!--Form Starts-->
+      <div class="col-5">
+        <section class="bordered-section">
+          <form>         
+            <!--Name field is mandatory-->
+            <div class="mb-3">  
+              <label for="exampleFormControlInput1" class="form-label text-secondary">Name:</label>
+              <input type="name" class="form-control bg-white text-primary" id="exampleFormControlTextInput1" placeholder="Name">
+            </div>
+            <!--Email address field is mandatory-->
+            <div class="mb-3">     
+              <label for="exampleFormControlInput1" class="form-label text-secondary">Email address:</label>
+              <input type="email" class="form-control bg-white text-primary" id="exampleFormControlInput1" placeholder="name@example.com">
+            </div>
+            <!--Message field-->
+            <div class="mb-3">
+              <label for="exampleFormControlTextarea1" class="form-label text-secondary">Message</label>
+              <textarea class="form-control bg-white text-primary" id="exampleFormControlTextarea1" placeholder=". . ."></textarea>
+            </div>
+            <!--Submit button is distinct from other buttons-->
+            <button type="submit" class="btn btn-secondary text-primary">Submit</button>
+          </form>
+        </section>
+      </div>
+      <!--Form Ends-->
+      <div class="col-1">
+      </div>
+    </div>
   </div>
-</div>
 </main>
 
 
@@ -102,7 +137,7 @@
     <a href="contact.html">Contact Me</a>
   </nav>
   <!--Footer Text-->
-  <p>&copy; 2026 Rowan Miles. All Rights Reserved.</p>
+  <p class="text-center">&copy; 2026 Rowan Miles. All Rights Reserved.</p>
 </footer>
 <!--Footer Ends-->
 
