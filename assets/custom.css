@@ -35,10 +35,6 @@ text
     text-align: center;
     }
 
-    .btn {
-    text-align: center;
-    }
-
     .bordered-section {
     border: 3px solid #587cad;
     }
@@ -72,6 +68,7 @@ text
   color: #ffffff;
   background-color: #587cad;
   border: none;
+  text-align: center;
    --bs-btn-hover-bg: #80c1ff;
    --bs-btn-active-bg: #587cad;
  }
